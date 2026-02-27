@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap" rel="stylesheet">
+    <title>tendances UI</title>
+
+    <style>
+        *{
+            font-family: "Bricolage Grotesque", sans-serif;
+        }
+
+        body{
+            background-color: #0A1F44;
+            height: 100vh;
+        }
+
+        section{
+            padding: 30px;
+            background-color: white;
+            margin-top: 1px;
+            border-radius: 20px;
+            margin-left: 20%;
+            margin-right: 20%;
+        }
+
+        section h2{
+            color: black;
+        }
+
+        section span::before{
+            content: "Au début des années 2000, les interfaces étaient très détaillées et réalistes c'est-à-dire les éléments numériques ressemblaient à des objets réels. Aujourd'hui, les Tendances UI oscillent entre deux pôles. D’un côté, la recherche de l’audace et de l’originalité et de l’autre, une simplicité maîtrisée. Ces orientations, en apparence opposées, répondent à un même objectif qui est de créer des expériences marquantes tout en facilitant la compréhension de l’utilisateur. Ces principales tendances sont :";
+            animation: change 240s infinite;
+
+        }
+
+        @keyframes change{
+            0%{
+                content: "Au début des années 2000, les interfaces étaient très détaillées et réalistes c'est-à-dire les éléments numériques ressemblaient à des objets réels. Aujourd'hui, les Tendances UI oscillent entre deux pôles. D’un côté, la recherche de l’audace et de l’originalité et de l’autre, une simplicité maîtrisée. Ces orientations, en apparence opposées, répondent à un même objectif qui est de créer des expériences marquantes tout en facilitant la compréhension de l’utilisateur. Ces principales tendances sont :";
+            }
+            10%{
+                content: "L’ANTI-DESIGN ou LE DESIGN PUNK : retour du brutalisme et du design “anti-design” : Face à l’uniformisation des interfaces « parfaites », de nombreux designers opèrent un retour à des styles rétro ou volontairement « laids » pour se démarquer. Le brutalisme web avec ses grilles visibles, typographies massives et compositions chaotiques revient sur le devant de la scène. Cette approche anti-design 2.0 assume des choix déroutants de manière intentionnelle. L’idée est de briser les règles esthétiques pour attirer l’attention dans un océan de sites trop uniformes. Cependant :  “punk” ne convient pas à tout, mais sur un portfolio créatif il peut faire mouche en affirmant une identité unique.";
+            }
+            20%{
+                content: "COULEURS VIVES et DESIGNS AUDACIEUX : Après des années de palettes sobres, on assiste à un retour de la couleur. Les designers semblent prêts à monter le volume chromatique : on prévoit une recrudescence de dégradés éclatants, de teintes franches et saturées assumées. Cet engouement pour les couleurs audacieuses apporte de la chaleur humaine face à des interfaces potentiellement trop froides ou générées automatiquement. Par exemple, des sites autrefois tout en beige et gris adoptent désormais des couleurs identitaires fortes, quitte à surprendre l’utilisateur, une façon de marquer les esprits et de se distinguer visuellement.";
+            }
+            30%{
+                content: "BLACK & WHITE : En parallèle, le dark mode continue de gagner du terrain pour son aspect élégant et le confort visuel qu’il apporte en faible luminosité. On voit aussi émerger davantage de designs en noir et blanc intégral, misant sur le contraste maximal et la sobriété, tendance qui pourrait se développer en 2026. Ces choix chromatiques opposés illustrent bien la diversité des approches visuelles du moment.";
+            }
+            40%{
+                content: "TYPOGRAPHIES : La typographie s’impose comme un élément central du design en 2026. Finie la typo figée : place aux polices variables et animées qui bougent au gré du défilement ou des interactions. Les textes deviennent vivants, par exemple une phrase d’en-tête dont le poids de fonte varie en temps réel ou des lettres qui s’étirent subtilement en réponse au curseur. L’enjeu est de transmettre une émotion ou un style en faisant de la typographie elle-même une expérience. Parallèlement, les mises en pages se font plus créatives et modulaires. Des compositions en couches superposées, des éléments qui débordent ou se chevauchent peuvent apporter de la personnalité tout en guidant le regard. Cette expressivité visuelle reste toutefois équilibrée par les principes de lisibilité, l’art consiste à marier créativité et clarté. Le concept de fluidité typographique est aussi de mise : grâce aux variable fonts, le texte s’adapte fluide à toutes les tailles d’écran et aux préférences utilisateurs, améliorant à la fois l’esthétique et le confort de lecture.";
+            }
+            50%{
+                content: "LES MICRO-INTERACTIONS : Les micro-interactions, ces petites animations discrètes qui répondent aux actions de l’utilisateur (hover, click, scroll) gagnent en maturité et en importance. En 2026, on parle de « micro-plaisir » : l’attention portée aux détails qui rendent l’interface vivante et agréable. Par exemple, un bouton qui rebondit légèrement lorsqu’on le presse, un formulaire dont les champs s’illuminent subtilement lors de la saisie, ou une icône qui se transforme en validant une action. Ces animations, aussi infimes soient-elles, contribuent à la personnalité du site et à la satisfaction d’usage. Surtout, elles sont désormais intégrées de manière responsable et accessible : on veille à ce qu’elles n’alourdissent pas l’expérience et qu’elles respectent les sensibilités. Les bibliothèques d’animation modernes simplifient leur implémentation, rendant cette couche de raffinement accessible à tous les projets. En somme, les micro-interactions ne sont plus un luxe superficiel, ce sont des détails qui distinguent un site mémorable d’un site simplement fonctionnel.";
+            }
+            60%{
+                content: "EFFETS INTERACTIFS : Lié aux micro-interactions, le scroll (défilement) devient lui aussi un terrain d’innovation. On ne se contente plus d’une page qui déroule du contenu de manière linéaire : le scroll sert de dispositif narratif interactif. Les sites proposent des scroll stories où la progression dans la page déclenche des transitions fluides, des changements de mise en page ou des animations contextuelles. Par exemple, un site peut révéler étape par étape une illustration animée au fil du défilement, comme les chapitres d’une histoire. L’objectif est de captiver l’attention de l’internaute en rendant la navigation plus ludique et immersive, sans toutefois le désorienter. Un défi est de s’assurer que ces effets restent fluides sur tous les dispositifs, ce qui paraît élégant sur un écran haut de gamme doit rester supportable sur un appareil moins puissant.";
+            }
+            70%{
+                content: "IMMERSION 3D : L’interface web cesse d’être strictement plate. Grâce aux avancées technologiques et aux outils accessibles, la 3D s’invite dans les interfaces de manière plus aboutie. On voit apparaître des éléments en trois dimensions qui interagissent avec l’utilisateur, par exemple des cartes ou illustrations en 3D qui bougent au passage du curseur ou selon l’orientation du mobile. On est loin des simples logos rotatifs des années passées : la 3D sert désormais un propos, créant une profondeur réelle et une émotion plutôt que de la déco gratuite. L’essor de la réalité augmentée (AR) et l’arrivée de casques comme l’Apple Vision Pro rendent aussi la notion d’espace de plus en plus pertinente dans la conception : même sur écran classique, on adopte une pensée “spatiale” en envisageant l’interface comme un environnement à parcourir, pas juste une page plane. Cela se traduit par des designs qui jouent sur les profondeurs de champ, des effets de parallax marqués, ou des éléments qui se comportent comme des objets physiques. La clé du succès sera de maintenir des performances optimales, une expérience 3D saccadée ou trop lourde nuirait plus qu’un bon vieux design 2D épuré.";
+            }
+            80%{
+                content: "LIQUID STYLE : Parmi les styles visuels de niche, on note la résurgence du neumorphisme (ou skeuomorphisme moderne) sous une forme assagie. Popularisé vers 2020 puis critiqué pour son manque d’accessibilité, le design « tout en relief doux » n’a pas totalement disparu : il a évolué vers un compromis appelé Soft UI. En 2026, on voit des interfaces qui reprennent la tactilité du neumorphisme, boutons moelleux, ombres douces donnant l’illusion d’objets physiques, tout en évitant ses écueils en termes de contraste et d’utilisabilité. Utilisé parcimonieusement, ce style apporte une profondeur subtile sans nuire à la clarté. De même, l’effet glassmorphism continue d’être exploité, notamment dans des contextes où l’on veut superposer des calques d’information avec élégance. Lorsqu’il est appliqué de façon responsable, c’est-à-dire en maintenant un bon contraste pour le texte et en n’abusant pas du flou, le “verre numérique” permet d’ajouter du relief et une hiérarchie visuelle sans surcharger l’interface. Par exemple, l’iOS 26 d’Apple utilise des fonds floutés translucides dans ses menus sans compromettre la lisibilité du texte blanc sur ces surfaces semi-transparentes. En somme, ces tendances « esthétiques » montrent que même les effets de style controversés peuvent trouver une seconde vie une fois adaptés aux contraintes d’accessibilité.";
+            }
+            90%{
+                content: "En 2026, les tendances UI misent sur l’audace et la personnalité. Entre retour du brutalisme, minimalisme expressif et intégration subtile de l’IA, le design s’émancipe des codes uniformes pour affirmer des identités fortes et singulières. Les tendances UI web et mobile ont transformé le développement en imposant une approche centrée sur l'utilisateur, axée sur l'accessibilité, et des interfaces immersives (3D, néomorphisme, animations, etc...). Elles ont accéléré l'adoption de frameworks multiplateformes (Flutter, React Native) et de Progressive Web Apps (PWA) pour une expérience fluide.";
+            }
+            100%{
+                content: "Au début des années 2000, les interfaces étaient très détaillées et réalistes c'est-à-dire les éléments numériques ressemblaient à des objets réels. Aujourd'hui, les Tendances UI oscillent entre deux pôles. D’un côté, la recherche de l’audace et de l’originalité et de l’autre, une simplicité maîtrisée. Ces orientations, en apparence opposées, répondent à un même objectif qui est de créer des expériences marquantes tout en facilitant la compréhension de l’utilisateur. Ces principales tendances sont :";
+            }
+        }
+        
+    </style>
+
+</head>
+<body>
+    <section>
+        <h2><u>UI</u> : <span></span></h2>
+    </section>
+    
+</body>
+</html>
